@@ -39,6 +39,14 @@ The time series were processed twice, with two different reference points:
 
 All notebooks are in **`Lagos_ISCE2_MultiBurst_Scripts.zip`**. Download the zip (click the file name, then the download button) and unzip it. Inside, the notebooks are arranged in the numbered folders described below.
 
+### Notebooks with results (Run 2, Ohenhen reference point, December 2026)
+
+The folder **`Results_Run2_OhenhenRef`** holds notebooks saved **with their outputs** (maps, charts, tables) from the December 2026 rerun with the Ohenhen and Shirzaei (2022) reference point. They can be opened on GitHub directly to see the results.
+
+| Folder | Notebook | Contents |
+|---|---|---|
+| `08_decomposition_vertical_eastwest` | `MB_ISCE2_ASC_DESC_Vertical_Decomposition_OhenhenRef_results.ipynb` | Vertical and east-west velocity from the ascending and descending MintPy results (both referenced to the Ohenhen point), GeoTIFF export and time series at the 11 points. Notes marked **Note** were added after the run to explain the reference point; no result was changed. |
+
 ## Contents and run order
 
 The folders are numbered in the order the notebooks were used.
