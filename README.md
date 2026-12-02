@@ -45,6 +45,9 @@ The folder **`Results_Run2_OhenhenRef`** holds notebooks saved **with their outp
 
 | Folder | Notebook | Contents |
 |---|---|---|
+| `04_load_data_MintPy` | `a_Load_Data_ASC.ipynb`, `a_Load_Data_DESC.ipynb` | Loading of the HyP3 multi-burst interferograms into MintPy (`ifgramStack.h5`, `geometryGeo.h5`): 509 ascending and 501 descending interferograms. These stacks were used by Run 2. |
+| `05_configure_MintPy` | `b_Update_Configuration_ASC_OhenhenRef.ipynb`, `b_Update_Configuration_DESC_OhenhenRef.ipynb` | MintPy settings of Run 2, including the Ohenhen reference point (6.87027° N, 3.190534° E) and the unwrapping-error correction (`bridging+phase_closure`). |
+| `06_MintPy_time_series` | `c_MintPy_Time_Series_ASC_OhenhenRef.ipynb`, `c_MintPy_Time_Series_DESC_OhenhenRef.ipynb` | The MintPy run of each track: network, reference point, unwrapping-error correction, inversion, ERA5 correction, deramping, DEM-error correction and LOS velocity (509 ascending, 497 descending interferograms used). About 79 MB and 67 MB: download them to open in Jupyter if GitHub does not preview them. |
 | `08_decomposition_vertical_eastwest` | `MB_ISCE2_ASC_DESC_Vertical_Decomposition_OhenhenRef_results.ipynb` | Vertical and east-west velocity from the ascending and descending MintPy results (both referenced to the Ohenhen point), GeoTIFF export and time series at the 11 points. Notes marked **Note** were added after the run to explain the reference point; no result was changed. |
 
 ## Contents and run order
